@@ -1,0 +1,17 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "public-website",
+    "user-panel",
+    "web-admin",
+    "shared-ui"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=public-website",
+    "dev:user": "npm run dev --workspace=user-panel",
+    "dev:admin": "npm run dev --workspace=web-admin",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
